@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>linkgenerator</title>
+  <!-- Подключаем иконки Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background: radial-gradient(circle at top left, #15001a, #000010 70%);
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      color: #b84dff;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 40px;
+      text-align: center;
+      color: #b84dff;
+      text-shadow: 0 0 12px #b84dff, 0 0 25px #8a2be2;
+    }
+
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      width: 85%;
+      max-width: 420px;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      justify-content: flex-start;
+      padding: 15px 20px;
+      border-radius: 12px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      text-decoration: none;
+      text-transform: uppercase;
+      background: rgba(30, 0, 40, 0.9);
+      color: #d9b3ff;
+      box-shadow: 0 0 12px rgba(184, 77, 255, 0.7);
+      transition: all 0.3s ease;
+    }
+
+    .btn i {
+      font-size: 1.3rem;
+      color: #b84dff;
+      min-width: 20px;
+      text-align: center;
+    }
+
+    .btn:hover {
+      background: rgba(45, 0, 60, 0.9);
+      box-shadow: 0 0 22px rgba(184, 77, 255, 1);
+      transform: translateY(-3px);
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2rem;
+      }
+      .btn {
+        font-size: 1rem;
+        padding: 12px 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>SITES</h1>
+  <div class="buttons">
+    <a href="https://www.logged.tg/auth/injuriespage" class="btn"><i class="fa-solid fa-star"></i>BEST SITE</a>
+    <a href="https://shockify.st/?code=MDYxNDk1MTE2MDIwNTI0NjcwNg==" class="btn"><i class="fa-solid fa-bolt"></i>SHOCKIFY</a>
+    <a href="https://immortal.st/?code=MDYxNDk1MTE2MDIwNTI0NjcwNg==" class="btn"><i class="fa-solid fa-heart"></i>IMMORTAL</a>
+  </div>
+</body>
+</html>
